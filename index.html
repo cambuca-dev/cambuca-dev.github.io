@@ -128,7 +128,7 @@
   // Edit these lists to add work.
   // video: file inside videos/ (mp4), or youtube: the video ID. img: file inside images/. Leave all empty for a placeholder.
   const games = [
-    { title: "Animal Tower Defense", role: "Full game · built in 2 days", video: "AnimalTowerDefense.mp4", text: "Tower defense in the pet and egg niche. Roll eggs for rarer pets, place them along the lane to stop zombie waves, upgrade them for more cash, and play through weather events and rebirths.", tags: ["Tower defense", "Pets", "Systems"] },
+    { title: "Animal Tower Defense", role: "Full game · built in 2 days", video: "AnimalTowerDefense.mp4", text: "Created with the help of Leif (creator of Slime RNG). Tower defense in the pet and egg niche. Roll eggs for rarer pets, place them along the lane to stop zombie waves, upgrade them for more cash, and play through weather events and rebirths.", tags: ["Tower defense", "Pets", "Systems"] },
     { title: "Break Piñatas for Animals", role: "Full game · built in 1 day", video: "BreakPinatasForAnimals.mp4", text: "Reverse-engineered from Break and Steal an Egg. Smash piñatas to hatch animals, run them home to earn cash, then buy better bats and trails.", tags: ["Reverse engineering", "Simulator", "UI"] },
     { title: "Build the Colosseum", role: "Full game · built in under a week", video: "BuildTheColosseum.mp4", text: "Reverse-engineered from Build the Pyramid. Training simulator where the server works together to build a colosseum: shared block goal, gym, upgrades, crates, gladiator unlocks and an admin panel.", tags: ["Reverse engineering", "Simulator", "Systems"] },
     { title: "Balloon Physics Machine Learning", role: "AI / physics", video: "BalloonPhysicsMachineLearning.mp4", text: "1v1 balloon arena with custom balloon physics and an opponent bot driven by machine learning.", tags: ["Machine learning", "Physics"] },
@@ -149,6 +149,16 @@
     { title: "Codes", role: "UI design", img: "CodesUI.png", text: "Code redemption menu.", tags: ["UI"] },
   ];
   const pipeline = [
+    {
+      name: "AI Thumbnail Bot",
+      text: "Most AI thumbnail bots are just marked-up versions of Gemini, so I built my own that runs completely free. The short version of how it works: give it a game idea and genre, and it studies what's winning in that genre, uses the game's real models as references, and makes finished thumbnails and a game icon.",
+      examples: [
+        { title: "Phoenix Strike", img: "ThumbPhoenixStrike.jpg", text: "Real in-game zombies and a Phoenix tower, with a live health bar hook.", tags: [] },
+        { title: "Wave 1 vs Wave 999", img: "ThumbWave1vs999.jpg", text: "Before-and-after progression layout, a proven format in the genre.", tags: [] },
+        { title: "Kraken Lightning", img: "ThumbKrakenLightning.jpg", text: "Close-up action shot built around a rare pet's ability.", tags: [] },
+        { title: "1 in 999M Dragon", img: "ThumbDragon999M.jpg", text: "Rarity hook pointing straight at the top-tier pet.", tags: [] },
+      ],
+    },
     {
       name: "AI UI Bot",
       text: "Describe a menu and it designs the full interface, themed to the game and ready to wire in. Everything below was made with it.",
